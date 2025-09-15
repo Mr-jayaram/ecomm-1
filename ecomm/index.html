@@ -1,0 +1,1538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Shop - Organic Farm</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Google Fonts (example, you might need to find the exact font) -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header-content">
+            <div class="logo">
+                <img src="https://jaiinfo.tech/logo/logo_only.png" alt=" Shop Logo">
+                <span> shop</span>
+            </div>
+            <nav class="main-nav">
+                <!-- <button class="btn btn-primary category-btn"><i class="fas fa-bars"></i> All Categories</button> -->
+               
+                <!-- These nav links are for desktop only -->
+                <ul class="nav-links desktop-only">
+                    <li><a href="#">Shop</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Contact</a></li>
+                    <li><a href="#">Track Order</a></li>
+                </ul>
+                <div>
+                    
+                </div>
+                
+            </nav>
+
+            <!-- These user actions are for desktop only -->
+            <div class="user-actions desktop-only">
+                <a href="#" class="special-offer"><i class="fas fa-gift"></i> <span>Special Offer</span></a>
+                <a href="#" class="profile"><i class="fas fa-user-circle"></i> <span>Profile</span></a>
+            </div>
+            <div class="mobile-menu-toggle" id="mobileMenuToggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+            <div class="search-bar-content container">
+                <div class="search-bar ">
+                    <input type="text" placeholder="Search product here...">
+                    <button><i class="fas fa-search"></i></button>
+                </div>
+            </div>
+
+    </header>
+
+    <!-- Mobile Menu Overlay (New addition for mobile navigation) -->
+    <div class="mobile-menu-overlay" id="mobileMenu">
+        <div class="mobile-menu-header">
+            <div class="logo">
+                <img src="https://via.placeholder.com/30x30/4CAF50/FFFFFF?text=B" alt=" Shop Logo">
+                <span> shop</span>
+            </div>
+            <button class="close-mobile-menu" id="closeMobileMenu"><i class="fas fa-times"></i></button>
+        </div>
+        <ul class="mobile-nav-links">
+            <li><a href="#">Shop</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">Track Order</a></li>
+        </ul>
+        <div class="mobile-user-actions">
+            <a href="#" class="special-offer"><i class="fas fa-gift"></i> <span>Special Offer</span></a>
+            <a href="#" class="profile"><i class="fas fa-user-circle"></i> <span>Profile</span></a>
+        </div>
+    </div>
+
+    <main class="main-content">
+        <section class="left-column">
+            <!-- Hero Section -->
+            <div class="hero-banner">
+                <div class="hero-text">
+                    <p class="discount">Save up 30% off</p>
+                    <h1> Vegetable Farm Organic 100%</h1>
+                    <p>Lorem ipsum dolor sit amet, consectetuer adipiscing elit, vehicula faucibus massa et velit nonenes.</p>
+                    <button class="btn btn-primary shop-now-btn">Shop Now</button>
+                </div>
+                <div class="hero-image">
+                    <img src="assets/img/banner/banner-1.png" alt="Man holding a box of vegetables">
+                </div>
+            </div>
+
+            <!-- Search by Category -->
+            <section class="category-grid-section">
+                <h3>Category</h3>
+                <div class="category-grid">
+                    <a href="#" class="category-item">
+                        <img src="assets/img/catogery/groceries.jpg" alt="Groceries">
+                        <span>Groceries</span>
+                    </a>
+                    <a href="#" class="category-item">
+                        <img src="assets/img/catogery/fish.jpg" alt="Fish">
+                        <span>Fish</span>
+                    </a>
+                    <a href="#" class="category-item">
+                        <img src="assets/img/catogery/meat.jpg" alt="Meat">
+                        <span>Meat</span>
+                    </a>
+                    <a href="#" class="category-item">
+                        <img src="assets/img/catogery/vegtable.jpg" alt="Vegetables">
+                        <span>Vegetables</span>
+                    </a>
+                    <a href="#" class="category-item">
+                        <img src="assets/img/catogery/fruits.jpg" alt="Fruits">
+                        <span>Fruits</span>
+                    </a>
+                     <a href="#" class="category-item">
+                        <img src="assets/img/catogery/icecream.jpg" alt="Ice Cream">
+                        <span>Ice Cream</span>
+                    </a>
+                </div>
+            </section>
+
+            <!-- Bottom Promo Banners (Left Column) -->
+            <section class="promo-banners promo-banners-bottom">
+                <a href="#" class="promo-banner-card green-bg">
+                    <div class="promo-text">
+                        <p>Buy 1 Get 1</p>
+                        <h3>Fresh Fruits Collection</h3>
+                        <button class="btn btn-outline">Order now</button>
+                    </div>
+                    <img src="assets/img/bg/fruits.png" alt="Fresh Fruits">
+                </a>
+                <a href="#" class="promo-banner-card pink-bg">
+                    <div class="promo-text">
+                        <p>Up to 50% Off</p>
+                        <h3>Vegetables Collection</h3>
+                        <button class="btn btn-outline">Order now</button>
+                    </div>
+                    <img src="assets/img/bg/vegetables.png" alt="Vegetables">
+                </a>
+            </section>
+
+            <!-- Featured Products (Left Column) -->
+            <section class="product-section">
+                <h2>Featured Products</h2>
+                <div class="product-grid">
+                    <!-- Product Card -->
+                    <div class="product-card">
+                        <img src="https://via.placeholder.com/150x150/d9f0d9/000000?text=Product+1" alt="Product 1">
+                        <h4>Product Item Name</h4>
+                        <div class="price">
+                            <span class="new-price">$120.00</span>
+                            <span class="old-price">$150.00</span>
+                        </div>
+                        <button class="btn btn-add-cart"><i class="fas fa-shopping-basket"></i> Add to Cart</button>
+                    </div>
+                    <div class="product-card">
+                        <img src="https://via.placeholder.com/150x150/d9f0d9/000000?text=Product+2" alt="Product 2">
+                        <h4>Product Item Name</h4>
+                        <div class="price">
+                            <span class="new-price">$120.00</span>
+                            <span class="old-price">$150.00</span>
+                        </div>
+                        <button class="btn btn-add-cart"><i class="fas fa-shopping-basket"></i> Add to Cart</button>
+                    </div>
+                    <div class="product-card">
+                        <img src="https://via.placeholder.com/150x150/d9f0d9/000000?text=Product+3" alt="Product 3">
+                        <h4>Product Item Name</h4>
+                        <div class="price">
+                            <span class="new-price">$120.00</span>
+                            <span class="old-price">$150.00</span>
+                        </div>
+                        <button class="btn btn-add-cart"><i class="fas fa-shopping-basket"></i> Add to Cart</button>
+                    </div>
+                    <div class="product-card">
+                        <img src="https://via.placeholder.com/150x150/d9f0d9/000000?text=Product+4" alt="Product 4">
+                        <h4>Product Item Name</h4>
+                        <div class="price">
+                            <span class="new-price">$120.00</span>
+                            <span class="old-price">$150.00</span>
+                        </div>
+                        <button class="btn btn-add-cart"><i class="fas fa-shopping-basket"></i> Add to Cart</button>
+                    </div>
+                    <div class="product-card">
+                        <img src="https://via.placeholder.com/150x150/d9f0d9/000000?text=Product+5" alt="Product 5">
+                        <h4>Product Item Name</h4>
+                        <div class="price">
+                            <span class="new-price">$120.00</span>
+                            <span class="old-price">$150.00</span>
+                        </div>
+                        <button class="btn btn-add-cart"><i class="fas fa-shopping-basket"></i> Add to Cart</button>
+                    </div>
+                </div>
+            </section>
+
+            
+
+            <!-- Featured Products (Right Column) -->
+            <section class="product-section">
+                <h2>Featured Products</h2>
+                <div class="product-grid">
+                     <div class="product-card">
+                        <img src="https://via.placeholder.com/150x150/d9f0d9/000000?text=Prod+A" alt="Product A">
+                        <h4>Product Item Name</h4>
+                        <div class="price">
+                            <span class="new-price">$120.00</span>
+                            <span class="old-price">$150.00</span>
+                        </div>
+                        <button class="btn btn-add-cart"><i class="fas fa-shopping-basket"></i> Add to Cart</button>
+                    </div>
+                    <div class="product-card">
+                        <img src="https://via.placeholder.com/150x150/d9f0d9/000000?text=Prod+B" alt="Product B">
+                        <h4>Product Item Name</h4>
+                        <div class="price">
+                            <span class="new-price">$120.00</span>
+                            <span class="old-price">$150.00</span>
+                        </div>
+                        <button class="btn btn-add-cart"><i class="fas fa-shopping-basket"></i> Add to Cart</button>
+                    </div>
+                    <div class="product-card">
+                        <img src="https://via.placeholder.com/150x150/d9f0d9/000000?text=Prod+C" alt="Product C">
+                        <h4>Product Item Name</h4>
+                        <div class="price">
+                            <span class="new-price">$120.00</span>
+                            <span class="old-price">$150.00</span>
+                        </div>
+                        <button class="btn btn-add-cart"><i class="fas fa-shopping-basket"></i> Add to Cart</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Deal of the Week Banner -->
+            <section class="deal-of-week-banner">
+                <h2>Deal of the Week</h2>
+                <div class="deal-content">
+                    <img src="https://via.placeholder.com/100x100/4CAF50/FFFFFF?text=Deal" alt="Deal Item">
+                    <div class="countdown" id="dealCountdown">
+                        <div class="time-box"><span id="days">00</span>Days</div>
+                        <div class="time-box"><span id="hours">00</span>Hrs</div>
+                        <div class="time-box"><span id="minutes">00</span>Mins</div>
+                        <div class="time-box"><span id="seconds">00</span>Secs</div>
+                    </div>
+                    <img src="https://via.placeholder.com/100x100/FF6347/FFFFFF?text=Berries" alt="Deal Berries">
+                </div>
+            </section>
+
+            <!-- Deals of the Week Products -->
+            <section class="product-section">
+                <h2>Deals of the Week</h2>
+                <div class="product-grid">
+                    <div class="product-card">
+                        <img src="https://via.placeholder.com/150x150/d9f0d9/000000?text=Deal+P1" alt="Product Deal 1">
+                        <h4>Product Item Name</h4>
+                        <div class="price">
+                            <span class="new-price">$120.00</span>
+                            <span class="old-price">$150.00</span>
+                        </div>
+                        <button class="btn btn-add-cart"><i class="fas fa-shopping-basket"></i> Add to Cart</button>
+                    </div>
+                    <div class="product-card">
+                        <img src="https://via.placeholder.com/150x150/d9f0d9/000000?text=Deal+P2" alt="Product Deal 2">
+                        <h4>Product Item Name</h4>
+                        <div class="price">
+                            <span class="new-price">$120.00</span>
+                            <span class="old-price">$150.00</span>
+                        </div>
+                        <button class="btn btn-add-cart"><i class="fas fa-shopping-basket"></i> Add to Cart</button>
+                    </div>
+                    <div class="product-card">
+                        <img src="https://via.placeholder.com/150x150/d9f0d9/000000?text=Deal+P3" alt="Product Deal 3">
+                        <h4>Product Item Name</h4>
+                        <div class="price">
+                            <span class="new-price">$120.00</span>
+                            <span class="old-price">$150.00</span>
+                        </div>
+                        <button class="btn btn-add-cart"><i class="fas fa-shopping-basket"></i> Add to Cart</button>
+                    </div>
+                    <div class="product-card">
+                        <img src="https://via.placeholder.com/150x150/d9f0d9/000000?text=Deal+P4" alt="Product Deal 4">
+                        <h4>Product Item Name</h4>
+                        <div class="price">
+                            <span class="new-price">$120.00</span>
+                            <span class="old-price">$150.00</span>
+                        </div>
+                        <button class="btn btn-add-cart"><i class="fas fa-shopping-basket"></i> Add to Cart</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Popular Brands -->
+            <section class="popular-brands-section">
+                <h2>Popular Brands</h2>
+                <div class="brand-grid">
+                    <div class="brand-carousel-inner">
+                        <!-- Original Brands (5 items) -->
+                        <img src="https://via.placeholder.com/100x50/e0ffe0/000000?text=Brand1" alt="Brand 1">
+                        <img src="https://via.placeholder.com/100x50/e0ffe0/000000?text=Brand2" alt="Brand 2">
+                        <img src="https://via.placeholder.com/100x50/e0ffe0/000000?text=Brand3" alt="Brand 3">
+                        <img src="https://via.placeholder.com/100x50/e0ffe0/000000?text=Brand4" alt="Brand 4">
+                        <img src="https://via.placeholder.com/100x50/e0ffe0/000000?text=Brand5" alt="Brand 5">
+                        <!-- Duplicated Brands for seamless loop (5 items) -->
+                        <img src="https://via.placeholder.com/100x50/e0ffe0/000000?text=Brand1" alt="Brand 1">
+                        <img src="https://via.placeholder.com/100x50/e0ffe0/000000?text=Brand2" alt="Brand 2">
+                        <img src="https://via.placeholder.com/100x50/e0ffe0/000000?text=Brand3" alt="Brand 3">
+                        <img src="https://via.placeholder.com/100x50/e0ffe0/000000?text=Brand4" alt="Brand 4">
+                        <img src="https://via.placeholder.com/100x50/e0ffe0/000000?text=Brand5" alt="Brand 5">
+                    </div>
+                </div>
+            </section>
+
+            <!-- More Collections/Banners -->
+            <section class="more-collections-grid">
+                <a href="#" class="collection-item">
+                    <img src="https://via.placeholder.com/100x80/90EE90/000000?text=Fruits" alt="Fruits Collection">
+                    <span>Fresh Fruits Collection</span>
+                </a>
+                <a href="#" class="collection-item">
+                    <img src="https://via.placeholder.com/100x80/90EE90/000000?text=Pine" alt="Pineapple">
+                    <span>Pineapple</span>
+                </a>
+                <a href="#" class="collection-item">
+                    <img src="https://via.placeholder.com/100x80/90EE90/000000?text=Veggies" alt="Vegetable Collection">
+                    <span>Vegetable Collection</span>
+                </a>
+                <a href="#" class="collection-item">
+                    <img src="https://via.placeholder.com/100x80/90EE90/000000?text=Groceries" alt="Grocery Item">
+                    <span>Grocery Item</span>
+                </a>
+            </section>
+
+            <!-- Features Section -->
+            <section class="features-section">
+                <div class="feature-item">
+                    <i class="fas fa-headset"></i>
+                    <span>24/7 Customer Support</span>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-leaf"></i>
+                    <span>Fresh Products</span>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-lock"></i>
+                    <span>Secure Payment</span>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-undo-alt"></i>
+                    <span>Return & Refund Policy</span>
+                </div>
+            </section>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-about">
+                <div class="logo">
+                    <img src="https://via.placeholder.com/30x30/4CAF50/FFFFFF?text=B" alt=" Shop Logo">
+                    <span> shop</span>
+                </div>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam at dignissim nunc, id maximus ex. Etiam nec dignissim elit, at dictum enim.</p>
+                <div class="app-downloads">
+                    <img src="https://via.placeholder.com/120x40/000000/FFFFFF?text=App+Store" alt="App Store">
+                    <img src="https://via.placeholder.com/120x40/000000/FFFFFF?text=Google+Play" alt="Google Play">
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>About Us</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms & Conditions</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Shop</h4>
+                <ul>
+                    <li><a href="#">Groceries</a></li>
+                    <li><a href="#">Vegetables</a></li>
+                    <li><a href="#">Fruits</a></li>
+                    <li><a href="#">Meat & Fish</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Help</h4>
+                <ul>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Shipping</a></li>
+                    <li><a href="#">Returns</a></li>
+                    <li><a href="#">Payments</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Popular</h4>
+                <ul>
+                    <li><a href="#">Best Sellers</a></li>
+                    <li><a href="#">Top Rated</a></li>
+                    <li><a href="#">New Arrivals</a></li>
+                    <li><a href="#">Deals</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="social-media">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+                <p>&copy; 2023  Shop. All Rights Reserved.</p>
+                <div class="payment-methods">
+                    <img src="https://via.placeholder.com/50x30/808080/FFFFFF?text=Visa" alt="Visa">
+                    <img src="https://via.placeholder.com/50x30/808080/FFFFFF?text=MC" alt="MasterCard">
+                    <img src="https://via.placeholder.com/50x30/808080/FFFFFF?text=PayPal" alt="PayPal">
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // --- Mobile Menu Toggle ---
+            const mobileMenuToggle = document.getElementById('mobileMenuToggle');
+            const mobileMenu = document.getElementById('mobileMenu');
+            const closeMobileMenu = document.getElementById('closeMobileMenu');
+            const body = document.body;
+
+            if (mobileMenuToggle) {
+                mobileMenuToggle.addEventListener('click', function() {
+                    mobileMenu.classList.add('active');
+                    body.style.overflow = 'hidden'; // Prevent scrolling when menu is open
+                });
+            }
+
+            if (closeMobileMenu) {
+                closeMobileMenu.addEventListener('click', function() {
+                    mobileMenu.classList.remove('active');
+                    body.style.overflow = ''; // Re-enable scrolling
+                });
+            }
+
+            // --- Deal of the Week Countdown ---
+            function setupCountdown() {
+                // Set the date we're counting down to (e.g., 7 days from now)
+                const countdownDate = new Date();
+                countdownDate.setDate(countdownDate.getDate() + 7); // Set to 7 days from now
+                // You can also set a specific future date:
+                // const countdownDate = new Date("Dec 25, 2024 00:00:00").getTime();
+
+                const x = setInterval(function() {
+                    const now = new Date().getTime();
+                    const distance = countdownDate - now;
+
+                    const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+                    const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                    const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+                    const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+                    // Display the result in the corresponding elements
+                    const daysSpan = document.getElementById("days");
+                    const hoursSpan = document.getElementById("hours");
+                    const minutesSpan = document.getElementById("minutes");
+                    const secondsSpan = document.getElementById("seconds");
+
+                    if (daysSpan) daysSpan.innerHTML = String(days).padStart(2, '0');
+                    if (hoursSpan) hoursSpan.innerHTML = String(hours).padStart(2, '0');
+                    if (minutesSpan) minutesSpan.innerHTML = String(minutes).padStart(2, '0');
+                    if (secondsSpan) secondsSpan.innerHTML = String(seconds).padStart(2, '0');
+
+                    // If the countdown is over, write some text
+                    if (distance < 0) {
+                        clearInterval(x);
+                        const countdownDiv = document.getElementById("dealCountdown");
+                        if (countdownDiv) {
+                            countdownDiv.innerHTML = "<div class='deal-ended'>DEAL EXPIRED</div>";
+                        }
+                    }
+                }, 1000); // Update every 1 second
+            }
+
+            setupCountdown();
+        });
+    </script>
+    <style>
+        /* Basic Reset & Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f8f8f8;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block; /* Remove extra space below images */
+}
+
+h1, h2, h3, h4 {
+    margin-bottom: 15px;
+    color: #222;
+    font-weight: 600;
+}
+
+h2 {
+    font-size: 1.6rem;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #eee;
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+section:not(.promo-banners){
+    padding:15px 30px;
+}
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    border: none;
+}
+
+.btn-primary {
+    background-color: #4CAF50; /* Green */
+    color: #fff;
+}
+
+.btn-primary:hover {
+    background-color: #45a049;
+}
+
+.btn-outline {
+    background-color: transparent;
+    color: #4CAF50;
+    border: 1px solid #4CAF50;
+}
+
+.btn-outline:hover {
+    background-color: #4CAF50;
+    color: #fff;
+}
+
+.btn-add-cart {
+    background-color: #e0ffe0; /* Light green */
+    color: #4CAF50;
+    font-size: 0.9rem;
+    padding: 8px 15px;
+    border: 1px solid #4CAF50;
+}
+
+.btn-add-cart:hover {
+    background-color: #4CAF50;
+    color: #fff;
+}
+.text-center{
+    text-align: center;
+}
+/* Header */
+.header {
+    background-color: #fff;
+    padding: 15px 0;
+    border-bottom: 1px solid #eee;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap; /* Allow wrapping on smaller screens */
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #4CAF50;
+}
+
+.logo img {
+    margin-right: 10px;
+    border-radius: 5px;
+    width: 50px;
+}
+
+.main-nav {
+    display: flex;
+    align-items: center;
+    flex-grow: 1;
+    margin: 0 20px; /* Space between logo and user actions */
+}
+
+.category-btn {
+    white-space: nowrap; /* Prevent text wrapping */
+    margin-right: 15px;
+}
+
+.category-btn i {
+    margin-right: 8px;
+}
+.search-bar-content{
+    /* width: 75%; */
+    /* margin-left: 12.5%; */
+    display: flex;
+    justify-content: flex-start;
+}
+.search-bar {
+    display: flex;
+    justify-content: flex-start;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    flex-grow: 1;
+    margin-top: 15px;
+    padding: 5px;
+    /* max-width: 400px; */
+    /* margin-left: 180px; */
+}
+
+.search-bar input {
+    border: none;
+    padding: 10px 15px;
+    flex-grow: 1;
+    outline: none;
+}
+
+.search-bar button {
+    background-color: #f8f8f8;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    color: #555;
+    transition: background-color 0.3s ease;
+}
+
+.search-bar button:hover {
+    background-color: #eee;
+}
+
+.nav-links {
+    display: flex;
+    font-size: 0.95rem;
+}
+
+.nav-links li {
+    margin-left: 20px;
+    white-space: nowrap;
+}
+
+.nav-links a:hover {
+    color: #4CAF50;
+}
+
+.user-actions {
+    display: flex;
+    align-items: center;
+    font-size: 0.95rem;
+}
+
+.user-actions a {
+    margin-left: 20px;
+    display: flex;
+    align-items: center;
+    white-space: nowrap;
+}
+
+.user-actions i {
+    margin-right: 5px;
+    color: #4CAF50;
+}
+
+.user-actions a:hover {
+    color: #4CAF50;
+}
+
+.mobile-menu-toggle {
+    display: none; /* Hidden on desktop */
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: #4CAF50;
+}
+
+/* Mobile Menu Overlay */
+.mobile-menu-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 280px; /* Width of the sidebar menu */
+    background-color: #fff;
+    z-index: 1000;
+    box-shadow: 2px 0 10px rgba(0,0,0,0.1);
+    transform: translateX(-100%); /* Initially off-screen to the left */
+    transition: transform 0.3s ease-in-out;
+    overflow-y: auto;
+    padding: 20px;
+    display: flex;
+    flex-direction: column; /* Stack header, links, actions vertically */
+}
+
+.mobile-menu-overlay.active {
+    transform: translateX(0); /* Slide into view */
+}
+
+.mobile-menu-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #eee;
+    margin-bottom: 20px;
+}
+
+.mobile-menu-header .logo {
+    font-size: 1.3rem; /* Slightly smaller logo in mobile menu */
+}
+
+.close-mobile-menu {
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    color: #333;
+    cursor: pointer;
+}
+
+.mobile-nav-links {
+    flex-grow: 1; /* Allows links to take available vertical space */
+}
+
+.mobile-nav-links li {
+    margin-bottom: 15px;
+}
+
+.mobile-nav-links a,
+.mobile-user-actions a {
+    display: block;
+    padding: 10px 0;
+    font-size: 1.1rem;
+    color: #333;
+    transition: color 0.2s ease;
+}
+
+.mobile-nav-links a:hover,
+.mobile-user-actions a:hover {
+    color: #4CAF50;
+}
+
+.mobile-user-actions {
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+}
+
+.mobile-user-actions a {
+    margin-bottom: 15px; /* Spacing between actions */
+    display: flex;
+    align-items: center;
+}
+
+.mobile-user-actions i {
+    margin-right: 10px;
+    color: #4CAF50;
+}
+
+
+/* Main Content Layout */
+.main-content {
+    display: flex;
+    gap: 30px;
+    /* padding: 3c0px; */
+}
+
+.left-column {
+    flex: 2; /* Takes 2/3 of space */
+}
+
+.right-column {
+    flex: 1; /* Takes 1/3 of space */
+}
+
+/* Hero Banner */
+.hero-banner {
+    background-color: #e6ffe6; /* Light green background */
+    border-radius: 10px;
+    padding: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    overflow: hidden; /* To contain background elements if added */
+}
+
+/* Placeholder for subtle background graphics */
+.hero-banner::before {
+    content: '';
+    position: absolute;
+    top: -20%;
+    left: -10%;
+    width: 120%;
+    height: 120%;
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="10" cy="10" r="5" fill="%23d9f0d9"/><path d="M50 0 L60 20 L40 20 Z" fill="%23d9f0d9"/><rect x="80" y="80" width="10" height="10" fill="%23d9f0d9"/></svg>'); /* Simple SVG placeholder */
+    background-repeat: repeat;
+    opacity: 0.4;
+    z-index: 0;
+}
+
+.hero-text {
+    flex: 1;
+    z-index: 1; /* Ensure text is above background graphics */
+}
+
+.hero-text .discount {
+    color: #4CAF50;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.hero-text h1 {
+    font-size: 2.5rem;
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+.hero-text p {
+    margin-bottom: 25px;
+    color: #555;
+}
+
+.hero-image {
+    flex-shrink: 0;
+    margin-left: 30px;
+    z-index: 1;
+}
+
+.hero-image img {
+    border-radius: 10px;
+}
+
+/* Category Grid */
+.category-grid-section {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 30px;
+}
+
+.category-grid {
+    display: grid; /* Default desktop grid */
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 15px;
+    justify-items: center;
+    text-align: center;
+}
+
+.category-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    border-radius: 10px;
+    transition: background-color 0.3s ease;
+}
+
+.category-item:hover {
+    background-color: #e6ffe6;
+}
+
+.category-item img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 10px;
+    border: 1px solid #eee;
+}
+
+.category-item span {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: #555;
+}
+
+/* Promo Banners */
+.promo-banners {
+    display: flex;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.promo-banner-card {
+    flex: 1;
+    border-radius: 10px;
+    padding:50px 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    overflow: hidden;
+    position: relative;
+}
+
+.promo-banner-card.green-bg {
+    background-color: #e6ffe6;
+}
+
+.promo-banner-card.pink-bg {
+    background-color: #ffe0f0;
+}
+
+.promo-banner-card .promo-text {
+    flex: 1;
+    z-index: 1;
+}
+
+.promo-banner-card .promo-text p {
+    font-size: 0.9rem;
+    color: #666;
+}
+
+.promo-banner-card .promo-text h3 {
+    font-size: 1.2rem;
+    margin: 5px 0 15px;
+    line-height: 1.3;
+}
+
+.promo-banner-card img {
+    height: 100px;
+    width: auto;
+    object-fit: contain;
+    margin-left: 15px;
+    z-index: 1;
+}
+
+.promo-banners-top .promo-banner-card {
+    padding: 15px;
+}
+.promo-banners-top .promo-banner-card img {
+    height: 60px;
+}
+.promo-banners-top .promo-banner-card .promo-text h3 {
+    font-size: 1rem;
+    margin-bottom: 5px;
+}
+.promo-banners-top .promo-banner-card .promo-text p {
+    font-size: 0.8rem;
+}
+
+
+/* Product Section */
+.product-section {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 30px;
+}
+
+.product-grid {
+    display: grid; /* Default desktop grid */
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+}
+
+.product-card {
+    border: 1px solid #eee;
+    border-radius: 8px;
+    padding: 15px;
+    text-align: center;
+    transition: box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+.product-card img {
+    margin: 0 auto 15px;
+    width: 120px; /* Smaller image size */
+    height: 120px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.product-card h4 {
+    font-size: 1rem;
+    font-weight: 500;
+    margin-bottom: 10px;
+    color: #444;
+}
+
+.product-card .price {
+    margin-bottom: 15px;
+}
+
+.product-card .new-price {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #4CAF50;
+    margin-right: 8px;
+}
+
+.product-card .old-price {
+    font-size: 0.9rem;
+    color: #888;
+    text-decoration: line-through;
+}
+
+/* Deal of the Week Banner */
+.deal-of-week-banner {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 30px;
+    text-align: center;
+}
+
+.deal-content {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 20px;
+    flex-wrap: wrap; /* Allow wrapping of items */
+}
+
+.deal-content > img { /* Target the images directly inside deal-content */
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid #ddd;
+    margin: 10px; /* Add some margin for spacing */
+}
+
+.countdown {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap; /* Allow time boxes to wrap */
+    justify-content: center;
+}
+
+.time-box {
+    background-color: #4CAF50;
+    color: #fff;
+    padding: 10px 15px;
+    border-radius: 5px;
+    font-size: 0.8rem;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.time-box span {
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.deal-ended {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #D32F2F; /* Red color for expired deal */
+    padding: 10px;
+}
+
+/* Popular Brands */
+.popular-brands-section {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 30px;
+    overflow: hidden; /* Hide overflowing parts of the carousel */
+}
+
+.brand-grid {
+    width: 100%; /* Take full width of its parent */
+}
+
+.brand-carousel-inner {
+    display: flex;
+    white-space: nowrap; /* Keep all items on one line */
+    gap: 20px; /* Space between brands */
+    animation: scrollBrands 30s linear infinite; /* Adjust duration for speed */
+    /* Make the inner content as wide as necessary to hold all images */
+    width: fit-content;
+}
+
+.brand-carousel-inner:hover {
+    animation-play-state: paused; /* Pause on hover */
+}
+
+.brand-carousel-inner img {
+    flex-shrink: 0; /* Important: Prevent images from shrinking */
+    width: 100px; /* Example fixed width for brand logos */
+    height: 50px; /* Example fixed height for brand logos */
+    object-fit: contain; /* Ensure logos fit within the box */
+
+    filter: grayscale(100%);
+    opacity: 0.7;
+    transition: filter 0.3s ease, opacity 0.3s ease;
+}
+
+.brand-carousel-inner img:hover {
+    filter: grayscale(0%);
+    opacity: 1;
+}
+
+@keyframes scrollBrands {
+    0% { transform: translateX(0); }
+    /* Translate by 50% of the brand-carousel-inner's total width.
+       Since it contains 2 sets of brands, -50% shifts exactly one set out,
+       making the second set appear as the first, creating a loop. */
+    100% { transform: translateX(-50%); }
+}
+
+
+/* More Collections Grid */
+.more-collections-grid {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 30px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.collection-item {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    transition: background-color 0.3s ease;
+}
+
+.collection-item:hover {
+    background-color: #f5f5f5;
+}
+
+.collection-item img {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 5px;
+    margin-right: 15px;
+}
+
+.collection-item span {
+    font-size: 0.95rem;
+    font-weight: 500;
+}
+
+/* Features Section */
+.features-section {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 30px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    justify-items: center;
+    text-align: center;
+}
+
+.feature-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 0.9rem;
+    color: #555;
+}
+
+.feature-item i {
+    font-size: 1.8rem;
+    color: #4CAF50;
+    margin-bottom: 10px;
+}
+
+
+/* Footer */
+.footer {
+    background-color: #222;
+    color: #f8f8f8;
+    padding-top: 50px;
+    margin-top: 50px;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 2fr repeat(4, 1fr); /* 5 columns, first is wider */
+    gap: 30px;
+    padding-bottom: 40px;
+    border-bottom: 1px solid #444;
+}
+
+.footer-about .logo span {
+    color: #4CAF50;
+}
+.footer-about p {
+    font-size: 0.9rem;
+    color: #bbb;
+    margin: 20px 0;
+}
+
+.app-downloads {
+    display: flex;
+    gap: 10px;
+}
+
+.app-downloads img {
+    height: 40px;
+    width: auto;
+    border-radius: 5px;
+}
+
+.footer-links h4 {
+    color: #fff;
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+}
+
+.footer-links ul li {
+    margin-bottom: 10px;
+}
+
+.footer-links a {
+    color: #bbb;
+    font-size: 0.9rem;
+}
+
+.footer-links a:hover {
+    color: #4CAF50;
+}
+
+.footer-bottom {
+    background-color: #1a1a1a;
+    padding: 20px 0;
+}
+
+.footer-bottom .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    font-size: 0.85rem;
+    color: #aaa;
+}
+
+.social-media a {
+    color: #bbb;
+    margin-right: 15px;
+    font-size: 1.1rem;
+}
+
+.social-media a:hover {
+    color: #4CAF50;
+}
+.payment-methods{
+    display: flex;
+    gap: 10px;
+}
+.payment-methods img {
+    height: 25px;
+    width: auto;
+    margin-left: 10px;
+}
+
+
+/* --- Mobile Responsiveness --- */
+@media (max-width: 1024px) {
+    /* Hide desktop-only elements */
+    .desktop-only {
+        display: none !important;
+    }
+
+    /* Show mobile menu toggle */
+    .mobile-menu-toggle {
+        display: block;
+    }
+
+    .main-content {
+        flex-direction: column;
+    }
+    .left-column, .right-column {
+        flex: auto; /* Take full width */
+        width: 100%;
+    }
+    .hero-banner {
+        flex-direction: column;
+        text-align: center;
+        padding: 30px;
+    }
+    .hero-image {
+        margin: 20px 0 0;
+    }
+    .hero-text h1 {
+        font-size: 2rem;
+    }
+    /* Header layout for smaller screens */
+    .header-content {
+        display: grid;
+        /* Define areas: logo, category button, toggle, search bar */
+        grid-template-areas:
+            "logo category toggle"
+            "search search search";
+        grid-template-columns: auto 1fr auto; /* logo auto, category 1fr, toggle auto */
+        grid-template-rows: auto auto; /* Two rows for content */
+        gap: 10px 15px; /* Row gap, column gap */
+        align-items: center;
+    }
+
+    .header-content .logo {
+        grid-area: logo;
+        justify-content: flex-start; /* Align logo to the left */
+        font-size: 1.3rem; /* Adjust logo size for mobile */
+    }
+    /* main-nav contains category-btn and search-bar */
+    .header-content .main-nav {
+        grid-area: unset; /* Reset desktop grid properties */
+        margin: 0;
+        display: contents; /* Make children direct grid items for positioning */
+    }
+    .header-content .category-btn {
+        grid-area: category;
+        width: auto; /* Allow button to size naturally */
+        font-size: 0.9rem;
+        padding: 8px 12px;
+        margin-right: 0; /* Remove extra margin from original styles */
+    }
+    .header-content .search-bar {
+        grid-area: search;
+        max-width: none; /* Allow search bar to take full width */
+        margin: 0; /* Remove margin from original styles */
+    }
+    .header-content .mobile-menu-toggle {
+        grid-area: toggle;
+        display: block; /* Ensure it's visible */
+        margin-left: auto; /* Push to the right edge */
+    }
+
+    /* Horizontal Scrolling for Categories and Products */
+    .category-grid,
+    .product-grid {
+        display: flex; /* Change to flex for horizontal layout */
+        flex-wrap: nowrap; /* Prevent items from wrapping */
+        overflow-x: auto; /* Enable horizontal scrolling */
+        -webkit-overflow-scrolling: touch; /* Smooth scrolling on iOS */
+        scroll-snap-type: x mandatory; /* Optional: snap to items */
+        justify-content: flex-start; /* Align items to the start */
+        gap: 20px; /* Consistent gap for flex items */
+        padding-bottom: 10px; /* Space for scrollbar (which is hidden) */
+
+        /* Hide scrollbar for Webkit browsers (Chrome, Safari) */
+        &::-webkit-scrollbar {
+            height: 0; /* Hide horizontal scrollbar */
+            width: 0; /* Hide vertical scrollbar, though not needed here */
+            display: none;
+        }
+        /* For Firefox */
+        scrollbar-width: none; /* Hide scrollbar for Firefox */
+    }
+
+    .category-item {
+        flex-shrink: 0; /* Prevent items from shrinking */
+        min-width: 120px; /* Fixed width for category items */
+        scroll-snap-align: start; /* Optional: snap to start of item */
+    }
+
+    .product-card {
+        flex-shrink: 0; /* Prevent items from shrinking */
+        min-width: 200px; /* Fixed width for product cards */
+        scroll-snap-align: start; /* Optional: snap to start of item */
+    }
+
+    .promo-banners {
+        flex-direction: column;
+    }
+    .promo-banner-card {
+        padding: 20px;
+    }
+    .promo-banner-card img {
+        height: 80px;
+    }
+    .promo-banners-top .promo-banner-card img {
+        height: 70px;
+    }
+
+    .deal-content {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .deal-content > img {
+        margin: 10px;
+    }
+    .countdown {
+        margin: 15px 0;
+    }
+
+    .more-collections-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .features-section {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    .footer-about {
+        margin-bottom: 30px;
+    }
+    .footer-about .logo {
+        justify-content: center;
+    }
+    .app-downloads {
+        justify-content: center;
+    }
+    .footer-bottom .container {
+        flex-direction: column;
+        gap: 15px;
+    }
+    .social-media {
+        order: 2;
+    }
+    .payment-methods {
+        order: 3;
+    }
+}
+
+@media (max-width: 768px) {
+    .header-content {
+        /* Adjust grid for smaller tablets: logo & toggle on first row, category then search below */
+        grid-template-areas:
+            "logo toggle"
+            "category category"
+            "search search";
+        grid-template-columns: 1fr auto; /* Logo takes more space, toggle is auto */
+        gap: 10px; /* Adjust gap */
+    }
+    .header-content .category-btn {
+         margin-top: 5px; /* Add some space below logo/toggle row */
+    }
+    .hero-text h1 {
+        font-size: 1.8rem;
+    }
+    .hero-banner {
+        padding: 20px;
+    }
+    .hero-image img {
+        max-width: 250px; /* Adjust size for smaller screens */
+    }
+    h2 {
+        font-size: 1.4rem;
+    }
+    /* Horizontal scroll for categories and products is still active */
+}
+
+@media (max-width: 480px) {
+    .header-content {
+        padding: 10px 0;
+        /* For very small screens, simplify the header further: logo & toggle, search bar below. */
+        /* Category button is hidden at this breakpoint in this example */
+        grid-template-areas:
+            "logo toggle"
+            "search search";
+        grid-template-columns: 1fr auto;
+    }
+    .header-content .category-btn {
+        display: none; /* Hide category button on smallest screens to simplify header */
+    }
+    .header-content .logo {
+        font-size: 1.1rem;
+    }
+    .search-bar input {
+        padding: 8px 10px;
+    }
+    .search-bar button {
+        padding: 8px 12px;
+    }
+    .hero-text h1 {
+        font-size: 1.5rem;
+    }
+    .hero-text p {
+        font-size: 0.9rem;
+    }
+    .promo-banner-card .promo-text h3 {
+        font-size: 1rem;
+    }
+    .category-item {
+        min-width: 100px; /* Smaller fixed width for category items */
+    }
+    .product-card {
+        min-width: 160px; /* Smaller fixed width for product cards */
+    }
+    .countdown .time-box {
+        font-size: 0.7rem;
+        padding: 8px 10px;
+    }
+    .countdown .time-box span {
+        font-size: 1.2rem;
+    }
+    .footer-about p {
+        font-size: 0.8rem;
+    }
+    .footer-bottom .container {
+        font-size: 0.75rem;
+    }
+}
+    </style>
+</body>
+</html>
